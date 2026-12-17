@@ -498,7 +498,7 @@ export class Opencast {
 
     const body = new FormData();
     body.append("mediaPackage", mediaPackage);
-    body.append("dublinCore", encodeURIComponent(dcc));
+    body.append("dublinCore", dcc);
     body.append("flavor", "dublincore/episode");
 
     return await this.request("ingest/addDCCatalog", { method: "post", body })
